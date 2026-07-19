@@ -1,0 +1,7 @@
+{
+  "name": "ionic_vue_yahoo_shopping_ranking_api_sample",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}

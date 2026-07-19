@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# Ionic / Capacitor
+.ionic/
+android/
+ios/
+
+# Environment files
+.env
+.env.*
+
+# Editor / OS files
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.log
+
+# Optional legacy Cordova paths
+# platforms/
+# plugins/
+# www/
